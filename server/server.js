@@ -12,8 +12,11 @@ const app = express();
 
 // Middleware - routes se pehle hona chahiye
 app.use(cors({
-    origin: "http://localhost:5173",
-    methods: ["GET", "POST", "PUT", "DELETE"],
+    origin: [
+        "http://localhost:5173",
+        "https://lecture-scheduler-six.vercel.app"
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
     allowedHeaders: ["Content-Type", "Authorization"]
 }));
 
